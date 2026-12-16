@@ -1,4 +1,4 @@
-line = "Sorry, running 10 minutes behind — I left on time, but traffic and one very confident wrong turn formed a committee and outvoted me."
+line = "I'll be ten minutes late. Google Maps said 12 minutes, and I made the mistake of believing in us both."
 print(line)
 try:
     import os
